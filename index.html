@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animal Life</title>
+<meta name="claude:search" content="Animal Life is a cute 2D walking life-simulation game: pick a baby bear, rabbit, puppy or kitten, walk with on-screen arrow keys, search any place on a Korean keyboard and visit it as a customer, learner or part-time worker. It has a life mode that raises a pet from birth as pet or owner, an adventure mode with quests and mini-games, trendy food crafting with pouring and swirling dough, four seasonal events with jump maps and a snowman contest, and an airplane trip with an interactive in-flight meal. Bright storybook scenes with sound effects, like a kids' role-play town game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body class="picking">
+<div id="app">
+  <header class="hud">
+    <div class="hl">
+      <button id="lifeBtn" class="lifeb" data-a="life">🌱 라이프모드</button>
+      <button id="searchBtn" class="search" data-a="search">🔍 장소검색</button>
+    </div>
+    <div id="placeName" class="pname">Animal Life</div>
+    <button id="advBtn" class="advb" data-a="adv" hidden>⚔️ 어드벤처!</button>
+    <button id="seasonBadge" class="pill" data-a="seasonInfo"></button>
+    <button class="pill" data-a="bag" aria-label="가방">🎒</button>
+    <div class="pill coins" aria-label="코인"><span class="coin"></span><b id="coins">0</b></div>
+  </header>
+  <main id="stage"><p style="padding:20px">게임을 불러오는 중…</p></main>
+  <footer class="ctl">
+    <div class="dpad" aria-label="방향키">
+      <button data-d="u" aria-label="위">▲</button>
+      <button data-d="l" aria-label="왼쪽">◀</button>
+      <button data-d="r" aria-label="오른쪽">▶</button>
+      <button data-d="d" aria-label="아래">▼</button>
+    </div>
+    <div class="mid">
+      <button id="saveBtn" class="saveb" data-a="save">💾 저장<span id="dirtyDot" hidden></span></button>
+      <button id="camBtn" class="camb" data-a="cam">📷 멀리 보기</button>
+    </div>
+    <button id="aBtn" class="abtn"><b>A</b><small id="aLbl">행동</small></button>
+  </footer>
+</div>
+<div id="overlay"></div>
+<div id="kb" hidden>
+  <div class="kbtop"><b id="kbTitle">장소검색</b><button class="btn sm" data-k="close">닫기</button></div>
+  <input id="kbIn" inputmode="none" autocomplete="off" spellcheck="false">
+  <div class="chips" id="kbChips"></div>
+  <div class="keys" id="kbKeys"></div>
+</div>
+<div id="toast"></div>
+<script src="js/core.js"></script>
+<script src="js/world.js"></script>
+<script src="js/places.js"></script>
+<script src="js/jobs.js"></script>
+<script src="js/games.js"></script>
+<script src="js/trip.js"></script>
+<script src="js/life.js"></script>
+<script src="js/adventure.js"></script>
+<script src="js/make.js"></script>
+<script src="js/seasons.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
