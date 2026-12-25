@@ -359,3 +359,12 @@ body.picking .hud>*:not(.pname),body.picking .ctl{visibility:hidden}
 .shopf .door{position:absolute;right:14px;bottom:0;width:44px;height:70px;background:#9b6a3c;border:3px solid var(--dk);border-bottom:0;border-radius:22px 22px 0 0}
 .shopf .door::after{content:"";position:absolute;right:7px;top:36px;width:7px;height:7px;border-radius:50%;background:var(--sun)}
 .birth .blanket{z-index:2}.birth .mini{bottom:22px}
+/* 핸드폰·아이패드 전체 화면: 노치/둥근 모서리 피하기, 전체 화면 버튼 */
+#app{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);box-sizing:border-box}
+.hud{padding-top:max(8px,env(safe-area-inset-top))}
+#overlay{padding:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.fsb{font-size:22px;justify-content:center;min-width:44px;padding:6px 10px;cursor:pointer}
+.fsb[hidden]{display:none}
+body.picking .hud>.fsb{visibility:visible}
+.howto{text-align:left;line-height:1.9;margin:6px 0}
+.howto b{background:var(--soft);padding:1px 7px;border-radius:8px;white-space:nowrap}

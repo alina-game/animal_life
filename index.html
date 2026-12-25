@@ -2,7 +2,15 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffd23f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Animal Life">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <title>Animal Life</title>
 <meta name="claude:search" content="Animal Life is a cute 2D walking life-simulation game: pick a baby bear, rabbit, puppy or kitten, walk with on-screen arrow keys, search any place on a Korean keyboard and visit it as a customer, learner or part-time worker. It has a life mode that raises a pet from birth as pet or owner, an adventure mode with quests and mini-games, trendy food crafting with pouring and swirling dough, four seasonal events with jump maps and a snowman contest, and an airplane trip with an interactive in-flight meal. Bright storybook scenes with sound effects, like a kids' role-play town game.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +29,7 @@
     <button id="advBtn" class="advb" data-a="adv" hidden>⚔️ 어드벤처!</button>
     <button id="seasonBadge" class="pill" data-a="seasonInfo"></button>
     <button class="pill" data-a="bag" aria-label="가방">🎒</button>
+    <button id="fsBtn" class="pill fsb" data-a="fullscreen" aria-label="전체 화면" hidden>⛶</button>
     <div class="pill coins" aria-label="코인"><span class="coin"></span><b id="coins">0</b></div>
   </header>
   <main id="stage"><p style="padding:20px">게임을 불러오는 중…</p></main>
